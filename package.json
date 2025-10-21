@@ -1,0 +1,20 @@
+{
+  "name": "smart-home-backend",
+  "version": "1.0.0",
+  "description": "A backend NodeJS server for smart-home full-stack homework application.",
+  "homepage": "https://github.com/sellami1/smart-home-backend#readme",
+  "bugs": {
+    "url": "https://github.com/sellami1/smart-home-backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sellami1/smart-home-backend.git"
+  },
+  "license": "ISC",
+  "author": "Kadhem SELLAMI",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
