@@ -2,8 +2,11 @@ const express = require('express');
 const mongoose = require('mongoose');
 const path = require('path');
 const routeAppareil = require('./routes/appareil.route');
+const cors = require("cors");
 
 const app = express();
+
+app.use(cors());
 
 // Middleware pour parser les requêtes JSON
 app.use(express.json());
